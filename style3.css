@@ -1,0 +1,179 @@
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --Light-red: hsl(0, 100%, 67%);
+  --Orangey-yellow: hsl(39, 100%, 56%);
+  --Green-teal: hsl(166, 100%, 37%);
+  --Cobalt-blue: hsl(234, 85%, 45%);
+
+  /* ## Gradients */
+
+  --Light-slate-blue-background: hsl(252, 100%, 67%);
+  --Light-royal-blue-background: hsl(241, 81%, 54%);
+
+  --Violet-blue-circle: hsla(256, 72%, 46%, 1);
+  --Persian-blue-circle: hsla(241, 72%, 46%, 0);
+
+  /* ### Neutral */
+
+  --White: hsl(0, 0%, 100%);
+  --Pale-blue: hsl(221, 100%, 96%);
+  --Light-lavender: hsl(241, 100%, 89%);
+  --Dark-gray-blue: hsl(224, 30%, 27%);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Hanken Grotesk", sans-serif;
+  width: 1440px;
+  background-color: var(--Light-lavender);
+}
+.card {
+  display: flex;
+  width: 720px;
+  margin: 150px auto;
+  background-color: var(--White);
+  border-radius: 20px;
+}
+.left {
+  width: 50%;
+  background: linear-gradient(
+    to bottom,
+    var(--Light-slate-blue-background),
+    var(--Light-royal-blue-background)
+  );
+  padding: 50px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+.right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 50px;
+  background-color: var(--White);
+  border-radius: 20px;
+  font-weight: 700;
+}
+p {
+  font-size: 18px;
+}
+.text {
+  color: var(--Light-lavender);
+}
+h1 {
+  font-size: 56px;
+  color: var(--White);
+}
+.great h2 {
+  color: var(--White);
+}
+.great {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 10px;
+}
+.circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    to top,
+    var(--Persian-blue-circle),
+    var(--Violet-blue-circle)
+  );
+}
+.right h2 {
+  color: var(--Dark-gray-blue);
+}
+.right p {
+  color: var(--Dark-gray-blue);
+}
+span {
+  color: var(--Light-lavender);
+}
+.react {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(243, 225, 225);
+  padding: 10px;
+  border-radius: 10px;
+}
+.react div {
+  display: flex;
+  gap: 10px;
+}
+.red p {
+  color: var(--Light-red);
+}
+
+.mem {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(245, 241, 232);
+  padding: 10px;
+  border-radius: 10px;
+}
+.mem div {
+  display: flex;
+  gap: 10px;
+}
+.yellow p {
+  color: var(--Orangey-yellow);
+}
+
+.ver {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(223, 238, 223);
+  padding: 10px;
+  border-radius: 10px;
+}
+.ver div {
+  display: flex;
+  gap: 10px;
+}
+.green p {
+  color: var(--Green-teal);
+}
+
+.vis {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--Pale-blue);
+  padding: 10px;
+  border-radius: 10px;
+}
+.vis div {
+  display: flex;
+  gap: 10px;
+}
+.blue p {
+  color: var(--Cobalt-blue);
+}
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+button {
+  background-color: var(--Dark-gray-blue);
+  color: var(--White);
+  padding: 20px;
+  font-size: 18px;
+  border-radius: 50px;
+  font-weight: 700;
+}
